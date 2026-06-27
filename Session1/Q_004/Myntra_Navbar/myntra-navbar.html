@@ -1,0 +1,111 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Myntra Navbar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #ff3f6c;
+        padding: 10px 20px;
+        color: white;
+      }
+
+      .logo {
+        font-size: 22px;
+        font-weight: bold;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 20px;
+      }
+
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      .menu-toggle {
+        display: none;
+        font-size: 22px;
+        cursor: pointer;
+      }
+
+      @media (max-width: 768px) {
+        .nav-links {
+          position: absolute;
+          top: 60px;
+          left: 0;
+          width: 100%;
+          background: #ff3f6c;
+          flex-direction: column;
+          align-items: center;
+          display: none;
+        }
+
+        .nav-links.active {
+          display: flex;
+        }
+
+        .menu-toggle {
+          display: block;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <pre>
+Prompt:
+"Generate a responsive navigation bar for a Myntra-style web app using HTML, CSS, and JavaScript. 
+The navbar should include links for Home, Explore, Cart, and Profile. 
+
+Desktop Requirements:
+- Horizontal navbar
+- Logo on left
+- Navigation links on right
+
+Mobile Requirements:
+- Hamburger menu icon
+- Clicking it should toggle the menu
+- Links should appear vertically
+
+Use clean styling similar to Myntra (pink theme)."
+  </pre
+    >
+
+    <!-- NAVBAR -->
+
+    <div class="navbar">
+      <div class="logo">Myntra</div>
+
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#">Home</a>
+        <a href="#">Explore</a>
+        <a href="#">Cart</a>
+        <a href="#">Profile</a>
+      </div>
+      
+    </div>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
